@@ -1,0 +1,1146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4efe5">
+<meta name="description" content="Ahmed Waes Karni (Wasif) | Accounting Major, Public Relations and Strategic Communications.">
+<meta name="author" content="Ahmed Waes Karni">
+<title>Wasif — Business, Communication & Leadership</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --paper:#f4efe5;
+  --ink:#171713;
+  --red:#d83b2e;
+  --gold:#bd9145;
+  --muted:#77746d;
+  --line:rgba(23,23,19,.17);
+  --dark:#171713;
+  --white:#fffdf7;
+  --font:'DM Sans',sans-serif;
+  --display:'Space Grotesk',sans-serif;
+  --mono:'DM Mono',monospace;
+}
+
+* {margin:0;padding:0;box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:85px}
+body {
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font);
+  overflow-x:hidden;
+}
+a {text-decoration:none;color:inherit}
+button {font:inherit}
+img {max-width:100%;display:block}
+::selection {background:var(--red);color:white}
+
+.wrap {width:min(1160px,88%);margin:auto}
+.mono {font-family:var(--mono)}
+.red {color:var(--red)}
+.gold {color:var(--gold)}
+.eyebrow {
+  font:500 11px var(--mono);
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+.section {padding:115px 0}
+.section-head {
+  display:flex;justify-content:space-between;
+  align-items:end;gap:20px;margin-bottom:55px;
+}
+.section-head h2 {
+  font:700 clamp(43px,7vw,76px)/.98 var(--display);
+  letter-spacing:-5px;
+}
+.section-number {color:var(--red);font:500 12px var(--mono)}
+.section-intro {
+  color:var(--muted);font-size:14px;line-height:1.8;
+  max-width:380px;
+}
+
+/* INTRO LOADER */
+
+.loader {
+  position:fixed;inset:0;background:var(--ink);
+  z-index:9999;display:grid;place-items:center;
+  color:var(--paper);transition:opacity .6s,visibility .6s;
+}
+.loader.hide {opacity:0;visibility:hidden}
+.loader-content {text-align:center}
+.loader-name {
+  font:700 35px var(--display);letter-spacing:-2px;
+}
+.loader-line {
+  width:130px;height:2px;background:#444;margin:20px auto;
+  overflow:hidden;
+}
+.loader-line:after {
+  content:"";display:block;width:100%;height:100%;
+  background:var(--red);animation:loading 1.2s ease infinite;
+  transform:translateX(-100%);
+}
+@keyframes loading {to{transform:translateX(100%)}}
+
+/* NAVIGATION */
+
+.nav {
+  position:fixed;top:0;left:0;width:100%;z-index:1000;
+  padding:19px 0;background:rgba(244,239,229,.91);
+  backdrop-filter:blur(15px);border-bottom:1px solid var(--line);
+}
+.nav-inner {display:flex;justify-content:space-between;align-items:center}
+.brand {
+  font:700 24px var(--display);letter-spacing:-1.5px;
+}
+.brand span {color:var(--red)}
+.nav-links {display:flex;align-items:center;gap:28px}
+.nav-links a {
+  font-size:11px;font-weight:700;text-transform:uppercase;
+  letter-spacing:1px;transition:.25s;
+}
+.nav-links a:hover {color:var(--red)}
+.nav-contact {
+  background:var(--ink);color:var(--paper)!important;
+  padding:12px 17px;
+}
+.nav-contact:hover {background:var(--red)}
+.menu-btn {
+  display:none;border:0;background:none;
+  font-size:26px;cursor:pointer;color:var(--ink);
+}
+
+/* HERO */
+
+.hero {
+  min-height:790px;min-height:100svh;
+  padding:145px 0 70px;position:relative;
+  display:flex;align-items:center;overflow:hidden;
+}
+.hero:before {
+  content:"";position:absolute;width:520px;height:520px;
+  border-radius:50%;background:var(--gold);
+  opacity:.09;right:-190px;top:100px;
+  animation:orbit 14s ease-in-out infinite;
+}
+.hero:after {
+  content:"";position:absolute;width:220px;height:220px;
+  border:1px solid var(--red);border-radius:50%;
+  right:9%;top:23%;opacity:.35;
+  animation:orbit 12s ease-in-out infinite reverse;
+}
+@keyframes orbit {
+  50% {transform:translate(-35px,35px) rotate(20deg)}
+}
+.hero-grid {
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.2fr .8fr;
+  align-items:center;gap:40px;
+}
+.availability {
+  display:inline-flex;align-items:center;gap:9px;
+  border:1px solid var(--line);border-radius:40px;
+  padding:9px 13px;margin-bottom:30px;
+  font:11px var(--mono);text-transform:uppercase;
+}
+.availability:before {
+  content:"";width:8px;height:8px;border-radius:50%;
+  background:#438b5b;box-shadow:0 0 10px #438b5b;
+}
+.hero h1 {
+  font:700 clamp(60px,9.5vw,116px)/.87 var(--display);
+  letter-spacing:-8px;text-transform:uppercase;
+}
+.hero h1 .outline {
+  color:transparent;-webkit-text-stroke:1.5px var(--ink);
+}
+.hero h1 .redline {color:var(--red)}
+.hero-description {
+  font-size:15px;line-height:1.9;color:#646158;
+  max-width:520px;margin:30px 0;
+}
+.hero-buttons {display:flex;gap:12px;flex-wrap:wrap}
+.button {
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:13px;padding:15px 21px;
+  font-size:12px;font-weight:800;letter-spacing:.5px;
+  border:1px solid var(--ink);transition:.3s;
+}
+.button-dark {background:var(--ink);color:var(--paper)}
+.button-light {background:transparent}
+.button:hover {
+  background:var(--red);border-color:var(--red);
+  color:white;transform:translateY(-4px);
+}
+.hero-note {margin-top:60px;font:10px var(--mono);letter-spacing:2px;color:var(--muted)}
+.hero-visual {position:relative;display:flex;justify-content:center}
+.photo-frame {
+  width:min(100%,390px);aspect-ratio:4/5;
+  background:var(--red);padding:12px;
+  transform:rotate(3deg);position:relative;
+  box-shadow:15px 17px 0 var(--ink);
+}
+.photo-inner {
+  width:100%;height:100%;background:#ded4c1;
+  overflow:hidden;position:relative;
+}
+.photo-inner img {
+  width:100%;height:100%;object-fit:cover;
+  object-position:center;
+}
+.photo-placeholder {
+  width:100%;height:100%;display:flex;
+  flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(145deg,#e3d5b8,#c4aa7d);
+  color:var(--ink);text-align:center;padding:20px;
+}
+.photo-placeholder strong {
+  font:700 clamp(65px,10vw,100px) var(--display);
+  letter-spacing:-9px;
+}
+.photo-placeholder span {font:11px var(--mono);letter-spacing:2px}
+.photo-caption {
+  position:absolute;bottom:20px;left:-28px;
+  background:var(--ink);color:var(--paper);
+  padding:13px 18px;transform:rotate(-5deg);
+  font:11px var(--mono);z-index:3;
+}
+.sticker {
+  position:absolute;top:-25px;right:-22px;
+  width:105px;height:105px;border-radius:50%;
+  background:var(--gold);display:grid;place-items:center;
+  text-align:center;color:var(--ink);
+  font:700 12px var(--mono);line-height:1.5;
+  transform:rotate(12deg);z-index:4;
+}
+
+/* MARQUEE */
+
+.marquee {
+  overflow:hidden;background:var(--red);color:white;
+  padding:19px 0;transform:rotate(-1.3deg) scale(1.02);
+}
+.marquee-track {
+  display:flex;width:max-content;
+  animation:marquee 25s linear infinite;
+}
+.marquee-track span {
+  font:700 19px var(--display);text-transform:uppercase;
+  letter-spacing:2px;padding:0 22px;white-space:nowrap;
+}
+.marquee-track b {color:#f0c978}
+@keyframes marquee {to{transform:translateX(-50%)}}
+
+/* ABOUT */
+
+.about-grid {
+  display:grid;grid-template-columns:1fr .9fr;
+  gap:80px;align-items:start;
+}
+.about-copy h3 {
+  font:700 clamp(27px,4vw,42px)/1.2 var(--display);
+  letter-spacing:-1.5px;margin-bottom:23px;
+}
+.about-copy p {
+  color:#69665e;font-size:14px;line-height:2;
+  margin-bottom:16px;
+}
+.about-highlight {
+  background:var(--ink);color:var(--paper);
+  padding:35px;position:relative;overflow:hidden;
+}
+.about-highlight:after {
+  content:"W";position:absolute;right:-10px;bottom:-90px;
+  font:700 220px var(--display);color:rgba(255,255,255,.045);
+}
+.about-highlight h3 {
+  font:700 26px var(--display);margin-bottom:24px;
+}
+.about-highlight p {
+  color:#c3bfb4;font-size:14px;line-height:1.9;
+  position:relative;z-index:1;
+}
+.focus-tags {display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}
+.focus-tags span {
+  border:1px solid #777;padding:9px 12px;
+  font:10px var(--mono);color:var(--paper);
+}
+
+/* EXPERIENCE */
+
+.experience-section {background:var(--ink);color:var(--paper)}
+.experience-section .section-intro {color:#aaa69b}
+.experience-section .section-number {color:#ed7466}
+.timeline {position:relative;margin-left:8px}
+.timeline:before {
+  content:"";position:absolute;left:0;top:5px;bottom:20px;
+  width:1px;background:#5a574e;
+}
+.timeline-item {
+  position:relative;padding:0 0 48px 40px;
+  display:grid;grid-template-columns:.65fr 1.35fr;gap:35px;
+}
+.timeline-item:before {
+  content:"";position:absolute;left:-5px;top:5px;
+  width:11px;height:11px;border-radius:50%;
+  background:var(--red);box-shadow:0 0 15px #d83b2e80;
+}
+.timeline-meta {font:11px var(--mono);color:#c5a466;line-height:2}
+.timeline-content h3 {
+  font:600 clamp(23px,3vw,31px) var(--display);
+  letter-spacing:-1px;margin-bottom:8px;
+}
+.timeline-content .role {
+  color:#d9a44f;font-size:12px;font-weight:700;
+  margin-bottom:17px;
+}
+.timeline-content ul {
+  padding-left:18px;color:#b9b6ad;
+  font-size:13px;line-height:2;
+}
+.timeline-content li {padding-left:5px;margin-bottom:5px}
+.timeline-content li::marker {color:var(--red)}
+
+/* ACHIEVEMENTS */
+
+.award-grid {
+  display:grid;grid-template-columns:repeat(2,1fr);gap:17px;
+}
+.award {
+  padding:30px;background:var(--white);
+  border:1px solid var(--line);min-height:190px;
+  position:relative;overflow:hidden;transition:.35s;
+}
+.award:hover {
+  background:var(--red);color:white;
+  transform:translateY(-7px);
+}
+.award-number {font:11px var(--mono);color:var(--red)}
+.award:hover .award-number {color:#ffd08c}
+.award h3 {
+  font:700 23px/1.2 var(--display);
+  letter-spacing:-1px;margin:28px 0 10px;
+}
+.award p {font-size:12px;color:var(--muted);line-height:1.7}
+.award:hover p {color:#f5dedb}
+.award-label {
+  position:absolute;top:22px;right:22px;
+  font:10px var(--mono);border:1px solid var(--line);
+  padding:6px 8px;
+}
+.award:hover .award-label {border-color:white}
+
+/* PROJECTS */
+
+.project-grid {
+  display:grid;grid-template-columns:repeat(2,1fr);gap:20px;
+}
+.project {
+  min-height:290px;position:relative;overflow:hidden;
+  padding:28px;background:var(--white);
+  border:1px solid var(--line);transition:.4s;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.project:nth-child(2) {background:#e8dfce}
+.project:nth-child(3) {background:#e6d9d2}
+.project:nth-child(4) {background:#dedbc9}
+.project:hover {transform:translateY(-6px);box-shadow:8px 8px 0 var(--red)}
+.project-top {
+  display:flex;justify-content:space-between;
+  font:10px var(--mono);letter-spacing:1px;
+}
+.project-icon {font-size:30px;color:var(--red)}
+.project h3 {
+  font:700 clamp(26px,3vw,35px)/1.05 var(--display);
+  letter-spacing:-1.5px;max-width:400px;
+}
+.project p {
+  max-width:450px;font-size:13px;color:#6d6961;
+  line-height:1.8;margin-top:12px;
+}
+.project-bottom {
+  display:flex;justify-content:space-between;
+  align-items:center;margin-top:20px;
+  font:10px var(--mono);text-transform:uppercase;
+}
+.project-bottom span:last-child {color:var(--red)}
+
+/* EDUCATION */
+
+.education-grid {display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.education-card {
+  padding:29px;background:var(--white);
+  border:1px solid var(--line);
+}
+.education-card.featured {
+  background:var(--red);color:white;
+}
+.education-card .edu-label {
+  font:10px var(--mono);letter-spacing:2px;
+  margin-bottom:25px;opacity:.75;
+}
+.education-card h3 {
+  font:700 25px var(--display);letter-spacing:-1px;
+  margin-bottom:10px;
+}
+.education-card p {font-size:13px;line-height:1.8;color:var(--muted)}
+.education-card.featured p {color:#f3d9d5}
+.education-card .year {
+  display:block;margin-top:23px;
+  font:11px var(--mono);
+}
+
+/* SKILLS */
+
+.skills-layout {display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}
+.skills-intro h3 {
+  font:700 39px/1.1 var(--display);
+  letter-spacing:-2px;
+}
+.skills-intro p {color:var(--muted);font-size:13px;line-height:1.8;margin-top:18px}
+.skill-group {margin-bottom:33px}
+.skill-group h4 {
+  font:11px var(--mono);text-transform:uppercase;
+  letter-spacing:2px;color:var(--red);margin-bottom:15px;
+}
+.skill-list {display:flex;flex-wrap:wrap;gap:9px}
+.skill-list span {
+  padding:12px 16px;border:1px solid var(--line);
+  font-size:12px;font-weight:600;
+  transition:.25s;background:var(--white);
+}
+.skill-list span:hover {
+  background:var(--ink);color:var(--paper);
+  transform:translateY(-3px);
+}
+
+/* CONTACT */
+
+.contact {
+  background:var(--red);color:white;padding:100px 0;
+  position:relative;overflow:hidden;
+}
+.contact:after {
+  content:"HELLO";position:absolute;right:-30px;bottom:-80px;
+  font:700 clamp(120px,25vw,330px)/1 var(--display);
+  color:rgba(255,255,255,.07);letter-spacing:-15px;
+  pointer-events:none;
+}
+.contact-inner {position:relative;z-index:2}
+.contact h2 {
+  font:700 clamp(55px,9vw,110px)/.9 var(--display);
+  letter-spacing:-7px;margin:30px 0;
+}
+.contact p {font-size:14px;line-height:1.8;max-width:460px;color:#f7ddd8}
+.contact .button {border-color:white;margin-top:28px}
+.contact .button:hover {background:var(--ink);border-color:var(--ink)}
+.social-links {
+  display:flex;flex-wrap:wrap;gap:12px;margin-top:45px;
+}
+.social-links a {
+  padding:12px 17px;border:1px solid rgba(255,255,255,.55);
+  font:11px var(--mono);transition:.25s;
+}
+.social-links a:hover {background:white;color:var(--red)}
+
+/* FOOTER */
+
+footer {background:var(--ink);color:var(--paper);padding:27px 0}
+.footer-inner {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;flex-wrap:wrap;
+}
+.footer-inner p {font:10px var(--mono);color:#aaa69b}
+.back-top {color:var(--gold)}
+
+/* ANIMATION */
+
+.reveal {
+  opacity:0;transform:translateY(35px);
+  transition:opacity .8s ease,transform .8s ease;
+}
+.reveal.visible {opacity:1;transform:translateY(0)}
+.hero-copy > * {
+  animation:rise .8s both;
+}
+.hero-copy > *:nth-child(2) {animation-delay:.1s}
+.hero-copy > *:nth-child(3) {animation-delay:.2s}
+.hero-copy > *:nth-child(4) {animation-delay:.3s}
+.hero-copy > *:nth-child(5) {animation-delay:.4s}
+.hero-visual {animation:photoEnter 1s .2s both}
+@keyframes rise {
+  from {opacity:0;transform:translateY(25px)}
+  to {opacity:1;transform:translateY(0)}
+}
+@keyframes photoEnter {
+  from {opacity:0;transform:translateX(35px) rotate(0)}
+  to {opacity:1;transform:translateX(0) rotate(0)}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .hero-grid {grid-template-columns:1fr .75fr;gap:20px}
+  .hero h1 {font-size:clamp(58px,10vw,85px);letter-spacing:-5px}
+  .about-grid,.skills-layout {grid-template-columns:1fr;gap:35px}
+  .timeline-item {grid-template-columns:.6fr 1.4fr;gap:20px}
+}
+@media(max-width:650px) {
+  .wrap {width:90%}
+  .nav {padding:15px 0}
+  .menu-btn {display:block}
+  .nav-links {
+    display:none;position:absolute;top:100%;left:0;width:100%;
+    padding:25px 5%;background:var(--paper);
+    border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:23px;
+  }
+  .nav-links.open {display:flex}
+  .nav-contact {text-align:center}
+  .hero {padding:125px 0 65px;min-height:auto}
+  .hero-grid {grid-template-columns:1fr;gap:65px}
+  .hero h1 {font-size:clamp(57px,13vw,85px);letter-spacing:-5px}
+  .hero-description {font-size:14px}
+  .hero-visual {width:83%;margin:0 auto}
+  .photo-frame {max-width:330px}
+  .section {padding:80px 0}
+  .section-head {display:block;margin-bottom:35px}
+  .section-head h2 {letter-spacing:-3px;margin:15px 0}
+  .section-intro {margin-top:17px}
+  .timeline-item {grid-template-columns:1fr;gap:12px;padding-left:28px}
+  .timeline:before {left:0}
+  .timeline-item:before {left:-5px}
+  .award-grid,.project-grid,.education-grid {grid-template-columns:1fr}
+  .award {min-height:175px}
+  .project {min-height:255px}
+  .contact {padding:80px 0}
+  .contact h2 {letter-spacing:-4px}
+  .footer-inner {flex-direction:column;align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+  }
+  .reveal {opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-name">WASIF<span class="red">.</span></div>
+    <div class="loader-line"></div>
+    <div class="eyebrow">BUILDING SOMETHING MEANINGFUL</div>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a href="#home" class="brand">W<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Awards</a>
+      <a href="#work">Work</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="availability">BUSINESS MINDED · PEOPLE FOCUSED</div>
+
+      <h1>
+        AHMED<br>
+        WAES<br>
+        <span class="redline">KARNI</span><br>
+        <span class="outline">(WASIF)</span>
+      </h1>
+
+      <p class="eyebrow" style="margin-top:28px">
+        ACCOUNTING · PUBLIC RELATIONS · STRATEGIC COMMUNICATIONS
+      </p>
+
+      <p class="hero-description">
+        An accounting major with a passion for business,
+        strategic communication, and creating meaningful
+        connections through leadership and event management.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#work" class="button button-dark">EXPLORE MY WORK ↗</a>
+        <a href="#contact" class="button button-light">GET IN TOUCH ↗</a>
+      </div>
+
+      <div class="hero-note">SCROLL TO DISCOVER — 01 / 06</div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="photo-frame">
+        <div class="photo-inner">
+          <!-- Add your photo as profile.jpg in the repository -->
+          <img src="profile.jpg" alt="Ahmed Waes Karni (Wasif)"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="photo-placeholder" style="display:none">
+            <strong>W.</strong>
+            <span>YOUR PORTRAIT GOES HERE</span>
+          </div>
+        </div>
+      </div>
+      <div class="photo-caption">DHAKA, BANGLADESH · 2026</div>
+      <div class="sticker">BUSINESS<br>MEETS<br>CREATIVITY ✳</div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>BUSINESS <b>✳</b> COMMUNICATION <b>✳</b> LEADERSHIP <b>✳</b> STRATEGY <b>✳</b> PEOPLE <b>✳</b> IMPACT <b>✳</b></span>
+    <span>BUSINESS <b>✳</b> COMMUNICATION <b>✳</b> LEADERSHIP <b>✳</b> STRATEGY <b>✳</b> PEOPLE <b>✳</b> IMPACT <b>✳</b></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-number">01 / WHO I AM</div>
+        <h2>BEYOND<br>THE <span class="red">NUMBERS.</span></h2>
+      </div>
+      <p class="section-intro">
+        A combination of business knowledge, communication,
+        creativity, and hands-on organizational experience.
+      </p>
+    </div>
+
+    <div class="about-grid reveal">
+      <div class="about-copy">
+        <h3>Business is about more than numbers. It's about people, ideas, and impact.</h3>
+
+        <p>
+          I am a BBA student majoring in Accounting and Information
+          Systems at Jagannath University, with a strong interest
+          in corporate management, accounting and finance,
+          public relations, marketing, and strategic communications.
+        </p>
+
+        <p>
+          My journey combines academic business knowledge with
+          hands-on experience in event management, brand promotion,
+          stakeholder engagement, and organizational leadership.
+        </p>
+
+        <p>
+          Through my involvement in corporate partnerships,
+          campus organizations, and events, I have developed the
+          ability to connect with people, coordinate teams,
+          build professional relationships, and turn ideas into
+          impactful initiatives.
+        </p>
+
+        <p>
+          I aspire to build a career at the intersection of
+          business strategy, corporate leadership, and
+          strategic communication.
+        </p>
+      </div>
+
+      <div class="about-highlight">
+        <div class="eyebrow gold">MY PROFESSIONAL OUTLOOK</div>
+        <h3>What I Bring to the Table.</h3>
+        <p>
+          A unique combination of business understanding,
+          communication skills, and practical event experience.
+          I enjoy bringing people together, developing relationships,
+          coordinating teams, and contributing to organizational growth.
+        </p>
+        <div class="focus-tags">
+          <span>BUSINESS</span>
+          <span>PEOPLE</span>
+          <span>STRATEGY</span>
+          <span>LEADERSHIP</span>
+          <span>CREATIVITY</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section experience-section" id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-number">02 / PROFESSIONAL JOURNEY</div>
+        <h2>WHERE I'VE<br><span class="gold">CONTRIBUTED.</span></h2>
+      </div>
+      <p class="section-intro">
+        Experiences that have shaped my understanding
+        of teamwork, communication, partnerships, and execution.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <article class="timeline-item reveal">
+        <div class="timeline-meta">
+          CURRENT<br>BRAND PROMOTION<br>01
+        </div>
+        <div class="timeline-content">
+          <h3>Tickify</h3>
+          <div class="role">STUDENT AMBASSADOR</div>
+          <ul>
+            <li>Building and maintaining relationships between Tickify and event organizers, student organizations, and institutional stakeholders.</li>
+            <li>Facilitating meetings and exploring potential collaborations to expand the platform's reach.</li>
+            <li>Promoting Tickify's services and campaigns through campus-level engagement and strategic outreach.</li>
+          </ul>
+          <p class="gold mono" style="margin-top:18px;font-size:12px">
+            ★ RANKED 4TH AMONG 67 CAMPUS AMBASSADORS
+          </p>
+        </div>
+      </article>
+
+      <article class="timeline-item reveal">
+        <div class="timeline-meta">
+          CURRENT<br>PUBLIC RELATIONS<br>02
+        </div>
+        <div class="timeline-content">
+          <h3>Core Entertainment</h3>
+          <div class="role">HEAD OF PUBLIC RELATIONS</div>
+          <ul>
+            <li>Managing external communications and developing relationships with potential corporate sponsors and brand partners.</li>
+            <li>Conducting partnership meetings and presenting sponsorship opportunities for organizational events.</li>
+            <li>Coordinating communication with artists and performers to support event arrangements.</li>
+            <li>Monitoring operational coordination and maintaining communication across teams to support smooth event execution.</li>
+          </ul>
+          <p class="gold mono" style="margin-top:18px;font-size:12px">
+            SELECTED EVENTS: CORE SPLASH · WET AREA
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="section" id="leadership">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-number">03 / LEADERSHIP</div>
+        <h2>LEADING<br>THROUGH <span class="red">ACTION.</span></h2>
+      </div>
+      <p class="section-intro">
+        Campus leadership, public relations, team coordination,
+        and organizational involvement.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <article class="timeline-item reveal">
+        <div class="timeline-meta">CURRENT<br>JAGANNATH UNIVERSITY</div>
+        <div class="timeline-content">
+          <h3>Jagannath University Career Club</h3>
+          <div class="role">MANAGEMENT TRAINEE</div>
+          <ul>
+            <li>Monitoring team activities and supporting the coordination and performance of general members.</li>
+            <li>Assisting in organizational planning, team management, and the execution of club initiatives.</li>
+          </ul>
+          <p class="gold mono" style="margin-top:15px;font-size:12px">
+            ACHIEVEMENT: DACO IT OF EXCELLENCE
+          </p>
+        </div>
+      </article>
+
+      <article class="timeline-item reveal">
+        <div class="timeline-meta">2024 — 2025<br>NOTRE DAME COLLEGE</div>
+        <div class="timeline-content">
+          <h3>Notre Dame Business Club</h3>
+          <div class="role">SECRETARY OF PUBLIC RELATIONS</div>
+          <ul>
+            <li>Managed external communications and maintained relationships with invited guests, sponsors, and stakeholders.</li>
+            <li>Coordinated public relations activities and supported the planning and execution of organizational events.</li>
+            <li>Facilitated stakeholder engagement and communication for workshops and business-related programs.</li>
+          </ul>
+          <p class="gold mono" style="margin-top:15px;font-size:12px">
+            ACHIEVEMENT: BUSINESS FEST BANGLADESH SEASON 09
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="section" id="achievements">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-number">04 / RECOGNITION</div>
+        <h2>MILESTONES<br>& <span class="red">ACHIEVEMENTS.</span></h2>
+      </div>
+      <p class="section-intro">
+        Selected recognitions and competitive achievements
+        from my academic and extracurricular journey.
+      </p>
+    </div>
+
+    <div class="award-grid">
+      <article class="award reveal">
+        <div class="award-number">01 / COMPETITION</div>
+        <div class="award-label">SEMIFINALIST</div>
+        <h3>NSU Hult Prize</h3>
+        <p>Recognized as a semifinalist in the NSU Hult Prize competition.</p>
+      </article>
+
+      <article class="award reveal">
+        <div class="award-number">02 / BUSINESS</div>
+        <div class="award-label">SEMIFINALIST</div>
+        <h3>MarcXcellence</h3>
+        <p>Reached the semifinal stage of the Business Case Competition.</p>
+      </article>
+
+      <article class="award reveal">
+        <div class="award-number">03 / RECOGNITION</div>
+        <div class="award-label">BEST AMBASSADOR</div>
+        <h3>DRMC National Business Carnival 2024</h3>
+        <p>Received the Best Campus Ambassador award.</p>
+      </article>
+
+      <article class="award reveal">
+        <div class="award-number">04 / CREATIVE ARTS</div>
+        <div class="award-label">CHAMPION</div>
+        <h3>7th National Art and Space Summit</h3>
+        <p>Secured the championship in the Digital Art category.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SELECTED WORK -->
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-number">05 / SELECTED WORK</div>
+        <h2>IDEAS INTO<br><span class="red">EXPERIENCES.</span></h2>
+      </div>
+      <p class="section-intro">
+        A selection of events, campaigns, and organizational
+        initiatives I have contributed to.
+      </p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project reveal">
+        <div class="project-top">
+          <span>01 / EVENT OPERATIONS</span>
+          <span class="project-icon">✳</span>
+        </div>
+        <div>
+          <h3>Core Splash & Wet Area</h3>
+          <p>
+            Contributed to public relations, external communication,
+            artist coordination, and the successful execution
+            of entertainment events.
+          </p>
+        </div>
+        <div class="project-bottom">
+          <span>CORE ENTERTAINMENT</span>
+          <span>EVENTS ↗</span>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-top">
+          <span>02 / EVENT ORGANIZATION</span>
+          <span class="project-icon">✳</span>
+        </div>
+        <div>
+          <h3>Business Fest Bangladesh — Season 09</h3>
+          <p>
+            Contributed to event organization, stakeholder
+            communication, guest relations, and public relations
+            as Secretary of Public Relations.
+          </p>
+        </div>
+        <div class="project-bottom">
+          <span>NOTRE DAME BUSINESS CLUB</span>
+          <span>FESTIVAL ↗</span>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-top">
+          <span>03 / CAMPUS INITIATIVE</span>
+          <span class="project-icon">✳</span>
+        </div>
+        <div>
+          <h3>DACO IT of Excellence</h3>
+          <p>
+            Contributed to the successful organization of
+            this initiative through involvement with
+            Jagannath University Career Club.
+          </p>
+        </div>
+        <div class="project-bottom">
+          <span>JNU CAREER CLUB</span>
+          <span>INITIATIVE ↗</span>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-top">
+          <span>04 / BRAND ENGAGEMENT</span>
+          <span class="project-icon">✳</span>
+        </div>
+        <div>
+          <h3>Tickify Campus Outreach</h3>
+          <p>
+            Building connections with event organizers and
+            student communities while promoting Tickify's
+            platform and exploring collaborations.
+          </p>
+        </div>
+        <div class="project-bottom">
+          <span>TICKIFY</span>
+          <span>CAMPAIGN ↗</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-number">06 / EDUCATION</div>
+        <h2>THE <span class="red">FOUNDATION.</span></h2>
+      </div>
+      <p class="section-intro">
+        My academic background and the foundation
+        behind my business perspective.
+      </p>
+    </div>
+
+    <div class="education-grid">
+
+      <article class="education-card featured reveal">
+        <div class="edu-label">CURRENT ACADEMIC JOURNEY</div>
+        <h3>Jagannath University</h3>
+        <p>Bachelor of Business Administration (BBA)</p>
+        <p>Department of Accounting and Information Systems</p>
+        <span class="year">EXPECTED GRADUATION · DECEMBER 2028</span>
+      </article>
+
+      <article class="education-card reveal">
+        <div class="edu-label">HIGHER SECONDARY EDUCATION</div>
+        <h3>Notre Dame College</h3>
+        <p>Higher Secondary Certificate (HSC)</p>
+        <p>Business Studies</p>
+        <span class="year">BANGLADESH</span>
+      </article>
+
+      <article class="education-card reveal">
+        <div class="edu-label">SECONDARY EDUCATION</div>
+        <h3>Motijheel Model School and College</h3>
+        <p>Secondary School Certificate (SSC)</p>
+        <p>Science</p>
+        <span class="year">BANGLADESH</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-number">07 / CAPABILITIES</div>
+        <h2>WHAT I <span class="red">BRING.</span></h2>
+      </div>
+    </div>
+
+    <div class="skills-layout reveal">
+      <div class="skills-intro">
+        <h3>A versatile skill set for a changing business world.</h3>
+        <p>
+          Combining interpersonal abilities, organizational
+          experience, business understanding, and digital tools.
+        </p>
+      </div>
+
+      <div>
+        <div class="skill-group">
+          <h4>Communication & Relations</h4>
+          <div class="skill-list">
+            <span>Public Speaking</span>
+            <span>Strategic Communication</span>
+            <span>Public Relations</span>
+            <span>Stakeholder Relations</span>
+            <span>Business Communication</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Leadership & Management</h4>
+          <div class="skill-list">
+            <span>Leadership</span>
+            <span>Team Coordination</span>
+            <span>Event Management</span>
+            <span>Problem Solving</span>
+            <span>Research</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Business & Marketing</h4>
+          <div class="skill-list">
+            <span>Brand Promotion</span>
+            <span>Partnership Development</span>
+            <span>Marketing</span>
+            <span>Business Understanding</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Digital Tools</h4>
+          <div class="skill-list">
+            <span>Microsoft Excel</span>
+            <span>Microsoft PowerPoint</span>
+            <span>Microsoft Office</span>
+            <span>Canva</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="skill-list">
+            <span>Bangla — Native</span>
+            <span>English — Fluent</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-inner">
+    <div class="eyebrow">LET'S CONNECT · COLLABORATE · CREATE</div>
+    <h2>HAVE AN<br>IDEA? <span style="color:#f3c978">LET'S TALK.</span></h2>
+
+    <p>
+      Open to meaningful professional connections,
+      collaborations, and opportunities that allow me
+      to learn, contribute, and grow.
+    </p>
+
+    <a href="mailto:wasifbusiness2004@gmail.com"
+       class="button button-light">
+       SEND ME AN EMAIL ↗
+    </a>
+
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/wasif-ahmed-929007296/"
+         target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+
+      <a href="https://www.facebook.com/wasifthefreak"
+         target="_blank" rel="noopener noreferrer">FACEBOOK ↗</a>
+
+      <a href="https://www.instagram.com/wasifthefreak/"
+         target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+
+      <a href="mailto:wasifbusiness2004@gmail.com">EMAIL ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap footer-inner">
+    <p>© 2026 AHMED WAES KARNI (WASIF). ALL RIGHTS RESERVED.</p>
+    <p>BUSINESS. PEOPLE. IMPACT.</p>
+    <a class="back-top mono" href="#home">BACK TO TOP ↑</a>
+  </div>
+</footer>
+
+<script>
+// PAGE LOADER
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    document.getElementById("loader").classList.add("hide");
+  }, 650);
+});
+
+// MOBILE MENU
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+  menuBtn.textContent = navLinks.classList.contains("open") ? "×" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// SCROLL REVEAL
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// CLOSE MENU WHEN CLICKING OUTSIDE
+document.addEventListener("click", event => {
+  if(!event.target.closest(".nav") && navLinks.classList.contains("open")) {
+    navLinks.classList.remove("open");
+    menuBtn.textContent = "☰";
+  }
+});
+</script>
+
+</body>
+</html>
