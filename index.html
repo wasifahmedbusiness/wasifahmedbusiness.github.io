@@ -273,6 +273,32 @@ img {max-width:100%;display:block}
   font:10px var(--mono);color:var(--paper);
 }
 
+/* ORGANIZATION LOGOS */
+
+.org-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.org-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 5px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 650px) {
+  .org-logo {
+    width: 40px;
+    height: 40px;
+  }
+}
+
 /* EXPERIENCE */
 
 .experience-section {background:var(--ink);color:var(--paper)}
@@ -893,7 +919,12 @@ footer {
           CURRENT<br>BRAND PROMOTION<br>01
         </div>
         <div class="timeline-content">
-          <h3>Tickify</h3>
+          
+<h3 class="org-heading">
+  <img src="images/tickify.png" alt="Tickify Logo" class="org-logo">
+  Tickify
+</h3>
+
           <div class="role">STUDENT AMBASSADOR</div>
           <ul>
             <li>Building and maintaining relationships between Tickify and event organizers, student organizations, and institutional stakeholders.</li>
@@ -911,7 +942,12 @@ footer {
           CURRENT<br>PUBLIC RELATIONS<br>02
         </div>
         <div class="timeline-content">
-          <h3>Core Entertainment</h3>
+          
+<h3 class="org-heading">
+  <img src="images/core.png" alt="Core Entertainment Logo" class="org-logo">
+  Core Entertainment
+</h3>
+
           <div class="role">HEAD OF PUBLIC RELATIONS</div>
           <ul>
             <li>Managing external communications and developing relationships with potential corporate sponsors and brand partners.</li>
@@ -948,7 +984,12 @@ footer {
       <article class="timeline-item reveal">
         <div class="timeline-meta">CURRENT<br>JAGANNATH UNIVERSITY</div>
         <div class="timeline-content">
-          <h3>Jagannath University Career Club</h3>
+          
+<h3 class="org-heading">
+  <img src="images/jnucc.png" alt="JNU Career Club Logo" class="org-logo">
+  Jagannath University Career Club
+</h3>
+
           <div class="role">MANAGEMENT TRAINEE</div>
           <ul>
             <li>Monitoring team activities and supporting the coordination and performance of general members.</li>
@@ -963,7 +1004,12 @@ footer {
       <article class="timeline-item reveal">
         <div class="timeline-meta">2024 — 2025<br>NOTRE DAME COLLEGE</div>
         <div class="timeline-content">
-          <h3>Notre Dame Business Club</h3>
+          
+<h3 class="org-heading">
+  <img src="images/ndbc.png" alt="Notre Dame Business Club Logo" class="org-logo">
+  Notre Dame Business Club
+</h3>
+
           <div class="role">SECRETARY OF PUBLIC RELATIONS</div>
           <ul>
             <li>Managed external communications and maintained relationships with invited guests, sponsors, and stakeholders.</li>
